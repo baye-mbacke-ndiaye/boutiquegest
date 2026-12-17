@@ -34,5 +34,20 @@ class Catalogue:
             raise ErreurCatalogue("Le prix doit être strictement positif")
         self.trouver(code).prix = prix
 
+    def modifier(self, code: str, nom: str, prix: int) -> None:
+        if not nom.strip():
+            raise ErreurCatalogue("Le nom du produit est obligatoire")
+        produit = self.trouver(code)
+        self.modifier_prix(code, prix)
+        produit.nom = nom.strip()
+
+    def supprimer(self, code: str) -> None:
+        produit = self.trouver(code)
+        if produit.stock != 0:
+            raise ErreurCatalogue(
+                "Impossible de supprimer un produit dont le stock n'est pas nul"
+            )
+        del self._produits[code]
+
     def tous(self):
         return list(self._produits.values())

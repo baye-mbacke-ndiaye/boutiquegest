@@ -23,3 +23,21 @@ def test_ct04_ajout_refuse_code_duplique_ou_prix_invalide(catalogue):
 def test_modifier_prix(catalogue):
     catalogue.modifier_prix("6001", 3600)
     assert catalogue.trouver("6001").prix == 3600
+
+
+def test_modifier_produit_preserve_son_stock(catalogue):
+    catalogue.modifier("6001", "Savon premium", 3900)
+    produit = catalogue.trouver("6001")
+    assert (produit.nom, produit.prix, produit.stock) == ("Savon premium", 3900, 24)
+
+
+def test_supprimer_produit_refuse_si_stock_non_nul(catalogue):
+    with pytest.raises(ErreurCatalogue, match="stock n'est pas nul"):
+        catalogue.supprimer("6001")
+    assert catalogue.trouver("6001").stock == 24
+
+
+def test_supprimer_produit_sans_stock(catalogue):
+    catalogue.trouver("6001").stock = 0
+    catalogue.supprimer("6001")
+    assert [produit.code for produit in catalogue.tous()] == ["6002"]
