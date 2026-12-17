@@ -1,6 +1,6 @@
 """Paramètres métier de BoutiqueGest."""
 
 DEVISE = "FCFA"
-# Seuil retenu après conflit (A proposait 10, B proposait 3) : 10 permet de
-# réapprovisionner avant la rupture ; les tests utilisent cette constante.
+# Seuil Babacar : 10 pour alerter tot et eviter la rupture de stock.
+# Choix garde car les tests utilisent SEUIL_STOCK_BAS = 10.
 SEUIL_STOCK_BAS = 10
