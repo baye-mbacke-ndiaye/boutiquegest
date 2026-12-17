@@ -7,7 +7,7 @@ BoutiqueGest est une application Python de gestion des activités d'une boutique
 - Projet tutoré : UCAB – Licence 3 Informatique de Gestion
 - Budget prévisionnel : 2 200 000 FCFA
 - Durée prévisionnelle : 6 semaines
-- Technologies : Python et pytest
+- Technologies : Python, Streamlit et pytest
 
 ## 2. Fonctionnalités
 
@@ -21,7 +21,7 @@ BoutiqueGest est une application Python de gestion des activités d'une boutique
 
 ## 3. Installation
 
-Prérequis : Python et Git.
+Prérequis : Python 3.10+ et Git.
 
 Cloner le dépôt :
 
@@ -48,7 +48,23 @@ Installer les dépendances :
 py -m pip install -r requirements.txt
 ```
 
-## 4. Exécution des tests
+## 4. Lancer l'application
+
+Depuis la racine du dépôt :
+
+```powershell
+py -m streamlit run app.py
+```
+
+Au premier lancement, créez un compte gérant. Celui-ci peut ensuite créer des
+comptes vendeurs depuis la page « Profil ». Les vendeurs peuvent enregistrer des
+ventes et consulter les produits, les alertes et l'historique.
+
+Les comptes, produits, mouvements et ventes sont conservés dans la session
+Streamlit en cours. Ils ne sont pas persistés après la fermeture de la session ;
+une base de données sera nécessaire pour un déploiement durable.
+
+## 5. Exécution des tests
 
 Lancer l'ensemble des tests automatisés :
 
@@ -58,9 +74,9 @@ py -m pytest -v
 
 Les tests couvrent les cinq user stories et les principaux cas normaux et erreurs.
 
-Dernière vérification réalisée : 16 tests réussis.
+Dernière vérification réalisée : 21 tests réussis.
 
-## 5. Organisation du dépôt
+## 6. Organisation du dépôt
 
 ```text
 boutiquegest/
@@ -84,7 +100,7 @@ boutiquegest/
 └── README.md
 ```
 
-## 6. Organisation Git
+## 7. Organisation Git
 
 - `main` : version stable du projet.
 - `develop` : branche d'intégration.
@@ -94,12 +110,12 @@ Les fonctionnalités sont intégrées dans `develop` après vérification. La br
 
 Un exercice de conflit Git a également été réalisé entre les deux membres du binôme, puis résolu et publié sur GitHub.
 
-## 7. Dépôt GitHub
+## 8. Dépôt GitHub
 
 https://github.com/baye-mbacke-ndiaye/boutiquegest.git
 
 
-## 8. Équipe du projet et répartition des contributions
+## 9. Équipe du projet et répartition des contributions
 
 Le projet BoutiqueGest est réalisé par une équipe de six membres.
 
