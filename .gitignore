@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# Secrets et configuration locale
+.env
+*.key
+secrets.*
+# Éditeurs et système
+.idea/
+.vscode/
+.DS_Store
+# Journaux
+*.log
