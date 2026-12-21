@@ -16,9 +16,9 @@ Identifier les produits dont le stock atteint ou descend sous le seuil d'alerte.
 
 \## 2. Règle de gestion
 
-Le seuil d'alerte est fixé à 10 unités.
+Le seuil d'alerte est fixé à 12 unités.
 
-Un produit est en alerte lorsque son stock est inférieur ou égal à 10.
+Un produit est en alerte lorsque son stock est inférieur ou égal à 12.
 
 
 
