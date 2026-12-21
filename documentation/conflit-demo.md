@@ -1,3 +1,10 @@
-﻿# Démonstration de conflit Git
+﻿# Démonstration de résolution de conflit Git
 
-Seuil d'alerte défini par un autre membre : 15 unités.
+Le groupe a constaté deux propositions :
+- Première proposition : seuil de 10 unités.
+- Deuxième proposition : seuil de 15 unités.
+
+Après discussion, le groupe retient le seuil de 10 unités,
+conformément à la règle de gestion du projet BoutiqueGest.
+
+Le conflit a été résolu et documenté.
